@@ -143,8 +143,8 @@ M3E Canvas 免费且采用 MIT 许可证，今后也不会改变。如果它为�
 
 合作、媒体采访等不适合发 Issue 的事宜，请通过以下方式联系：
 
-<p><a href="mailto:syntaxstudiobd@gmail.com"><img src="docs/readme/ui/contact-mail.png" height="48" alt="syntaxstudiobd@gmail.com" /></a><a href="https://github.com/solobd"><img src="docs/readme/ui/contact-x.png" height="48" alt="@solobd on GitHub" /></a></p>
+<p>📧 <a href="mailto:syntaxstudiobd@gmail.com">syntaxstudiobd@gmail.com</a> · Syntax Studio BD</p>
 
 ## <img src="docs/readme/ui/icon-license.png" width="32" height="32" align="absmiddle" alt="" /> 许可证
 
-MIT © lnkiai
+MIT © Syntax Studio BD (Md Golam Rasul). Original work © lnkiai, see LICENSE.

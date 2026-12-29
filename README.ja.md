@@ -143,8 +143,8 @@ M3E Canvas は無料で MIT ライセンスのまま続けます。時間の節�
 
 Issue に向かない相談（協業や取材など）は、こちらからどうぞ。
 
-<p><a href="mailto:syntaxstudiobd@gmail.com"><img src="docs/readme/ui/contact-mail.png" height="48" alt="syntaxstudiobd@gmail.com" /></a><a href="https://github.com/solobd"><img src="docs/readme/ui/contact-x.png" height="48" alt="@solobd on GitHub" /></a></p>
+<p>📧 <a href="mailto:syntaxstudiobd@gmail.com">syntaxstudiobd@gmail.com</a> · Syntax Studio BD</p>
 
 ## <img src="docs/readme/ui/icon-license.png" width="32" height="32" align="absmiddle" alt="" /> ライセンス
 
-MIT © lnkiai
+MIT © Syntax Studio BD (Md Golam Rasul). Original work © lnkiai, see LICENSE.
