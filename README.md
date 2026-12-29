@@ -143,7 +143,7 @@ Thanks to everyone who has contributed code, ideas and reviews:
 
 For anything that does not fit an issue, such as collaboration or press, get in touch:
 
-<p>📧 <a href="mailto:syntaxstudiobd@gmail.com">syntaxstudiobd@gmail.com</a> · Syntax Studio BD</p>
+<p><a href="mailto:syntaxstudiobd@gmail.com"><img src="docs/readme/ui/contact-mail.png" height="48" alt="syntaxstudiobd@gmail.com" /></a></p>
 
 ## <img src="docs/readme/ui/icon-license.png" width="32" height="32" align="absmiddle" alt="" /> License
 

@@ -143,7 +143,7 @@ M3E Canvas는 무료이며 MIT 라이선스로 계속 유지됩니다. 시간을
 
 협업이나 취재처럼 Issue에 맞지 않는 문의는 아래로 연락해 주세요.
 
-<p>📧 <a href="mailto:syntaxstudiobd@gmail.com">syntaxstudiobd@gmail.com</a> · Syntax Studio BD</p>
+<p><a href="mailto:syntaxstudiobd@gmail.com"><img src="docs/readme/ui/contact-mail.png" height="48" alt="syntaxstudiobd@gmail.com" /></a></p>
 
 ## <img src="docs/readme/ui/icon-license.png" width="32" height="32" align="absmiddle" alt="" /> 라이선스
 
