@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lnkiai/m3e-canvas/stargazers"><picture><source media="(max-width: 767px)" srcset="https://img.shields.io/github/stars/lnkiai/m3e-canvas?style=flat-square&logo=github&logoColor=white&color=6750A4&labelColor=1D1B20" /><img alt="GitHub stars" src="https://img.shields.io/github/stars/lnkiai/m3e-canvas?style=for-the-badge&logo=github&logoColor=white&color=6750A4&labelColor=1D1B20" /></picture></a>
-  <a href="https://github.com/sponsors/lnkiai"><picture><source media="(max-width: 767px)" srcset="https://img.shields.io/github/sponsors/lnkiai?style=flat-square&logo=githubsponsors&logoColor=white&color=7D5260&labelColor=1D1B20" /><img alt="Sponsors" src="https://img.shields.io/github/sponsors/lnkiai?style=for-the-badge&logo=githubsponsors&logoColor=white&color=7D5260&labelColor=1D1B20" /></picture></a>
+  <a href="https://github.com/solobd/UI-Design-Tool/stargazers"><picture><source media="(max-width: 767px)" srcset="https://img.shields.io/github/stars/solobd/UI-Design-Tool?style=flat-square&logo=github&logoColor=white&color=6750A4&labelColor=1D1B20" /><img alt="GitHub stars" src="https://img.shields.io/github/stars/solobd/UI-Design-Tool?style=for-the-badge&logo=github&logoColor=white&color=6750A4&labelColor=1D1B20" /></picture></a>
+  <a href="https://github.com/solobd"><picture><source media="(max-width: 767px)" srcset="https://img.shields.io/github/followers/solobd?style=flat-square&logo=githubsponsors&logoColor=white&color=7D5260&labelColor=1D1B20" /><img alt="Sponsors" src="https://img.shields.io/github/followers/solobd?style=for-the-badge&logo=githubsponsors&logoColor=white&color=7D5260&labelColor=1D1B20" /></picture></a>
   <a href="LICENSE"><picture><source media="(max-width: 767px)" srcset="https://img.shields.io/badge/license-MIT-625B71?style=flat-square&labelColor=1D1B20" /><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-625B71?style=for-the-badge&labelColor=1D1B20" /></picture></a>
   <br />
   <a href="https://m3.material.io/"><picture><source media="(max-width: 767px)" srcset="https://img.shields.io/badge/Material_3-Expressive-6750A4?style=flat-square&logo=materialdesign&logoColor=white&labelColor=1D1B20" /><img alt="Material 3 Expressive" src="https://img.shields.io/badge/Material_3-Expressive-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white&labelColor=1D1B20" /></picture></a>
@@ -31,7 +31,7 @@
 
 M3E Canvas는 진짜 Material 3 Expressive 부품으로 앱 화면을 그리는 무료 오픈소스 스케치 도구입니다. 브라우저에서만 동작하며 계정도, 서버도, 설치도 필요 없습니다. 그린 화면은 정확한 프롬프트가 되어, Claude Code, Codex, Gemini CLI, Cursor 등 프롬프트를 받을 수 있는 AI 코딩 도구라면 무엇이든 동작하는 앱으로 만들 수 있습니다.
 
-<p align="center"><a href="https://lnkiai.github.io/m3e-canvas/"><img src="docs/readme/ui/open-ko.png" height="56" alt="앱 열기" /></a></p>
+<p align="center"><a href="https://ui-design-tool.vercel.app/"><img src="docs/readme/ui/open-ko.png" height="56" alt="앱 열기" /></a></p>
 
 ## <img src="docs/readme/ui/icon-how.png" width="32" height="32" align="absmiddle" alt="" /> 사용 방법
 
@@ -107,13 +107,13 @@ npm run build      # ./out 에 정적 내보내기
 
 ## <img src="docs/readme/ui/icon-contribute.png" width="32" height="32" align="absmiddle" alt="" /> 기여
 
-버그 보고, 부품 요청, PR을 환영합니다. 절차와 약속(주석은 영어, 모든 문구는 4개 언어)은 [CONTRIBUTING.md](CONTRIBUTING.md)에 정리되어 있습니다. 질문은 [Discussions](https://github.com/lnkiai/m3e-canvas/discussions)로 보내 주세요.
+버그 보고, 부품 요청, PR을 환영합니다. 절차와 약속(주석은 영어, 모든 문구는 4개 언어)은 [CONTRIBUTING.md](CONTRIBUTING.md)에 정리되어 있습니다. 질문은 [Discussions](https://github.com/solobd/UI-Design-Tool/discussions)로 보내 주세요.
 
 ## <img src="docs/readme/ui/icon-support.png" width="32" height="32" align="absmiddle" alt="" /> 후원
 
-M3E Canvas는 무료이며 MIT 라이선스로 계속 유지됩니다. 시간을 아끼는 데 도움이 되었다면 [GitHub Sponsors](https://github.com/sponsors/lnkiai)에서 개발을 후원해 주세요. 새 부품, 프롬프트 다듬기, 기여 검토에 드는 시간에 쓰입니다. 후원 여부로 기능이 달라지지 않습니다.
+M3E Canvas는 무료이며 MIT 라이선스로 계속 유지됩니다. 시간을 아끼는 데 도움이 되었다면 [GitHub Sponsors](https://github.com/solobd)에서 개발을 후원해 주세요. 새 부품, 프롬프트 다듬기, 기여 검토에 드는 시간에 쓰입니다. 후원 여부로 기능이 달라지지 않습니다.
 
-<p><a href="https://github.com/sponsors/lnkiai"><img src="docs/readme/ui/sponsor-ko.png" height="48" alt="GitHub에서 후원하기" /></a></p>
+<p><a href="https://github.com/solobd"><img src="docs/readme/ui/sponsor-ko.png" height="48" alt="GitHub에서 후원하기" /></a></p>
 
 개발을 이어갈 수 있게 후원해 주신 분들께 감사드립니다.
 
@@ -143,7 +143,7 @@ M3E Canvas는 무료이며 MIT 라이선스로 계속 유지됩니다. 시간을
 
 협업이나 취재처럼 Issue에 맞지 않는 문의는 아래로 연락해 주세요.
 
-<p><a href="mailto:info@lnkiai.com"><img src="docs/readme/ui/contact-mail.png" height="48" alt="info@lnkiai.com" /></a><a href="https://x.com/lnkiai"><img src="docs/readme/ui/contact-x.png" height="48" alt="@lnkiai on X" /></a></p>
+<p><a href="mailto:syntaxstudiobd@gmail.com"><img src="docs/readme/ui/contact-mail.png" height="48" alt="syntaxstudiobd@gmail.com" /></a><a href="https://github.com/solobd"><img src="docs/readme/ui/contact-x.png" height="48" alt="@solobd on GitHub" /></a></p>
 
 ## <img src="docs/readme/ui/icon-license.png" width="32" height="32" align="absmiddle" alt="" /> 라이선스
 

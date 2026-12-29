@@ -10,7 +10,7 @@ changes and send code. Japanese, Chinese and Korean summaries are at the end.
   issue first so we can agree on the shape of the change before you spend
   time on it. Material 3 Expressive has a specific vocabulary, and the prompt
   is tuned carefully; a short discussion up front saves rework.
-- **Questions and ideas**: use [Discussions](https://github.com/lnkiai/m3e-canvas/discussions).
+- **Questions and ideas**: use [Discussions](https://github.com/solobd/UI-Design-Tool/discussions).
 
 ## Setting up
 
